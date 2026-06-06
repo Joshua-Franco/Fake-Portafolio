@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Travel anywhere</title>
+    <!-- Framework CSS utility (Tailwind v4) -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <!-- Estilos personalizados -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Barra de navegación fija en la parte superior -->
+    <nav class="fixed inset-x-0 top-0 z-50">
+        <div class="max-w-7xl mx-auto px-6 py-3 flex items-center justify-between">
+            <a href="#inicio" class="text-white font-semibold text-4xl transition-transform duration-200 hover:scale-110">Travel</a>
+            <!-- Menú de navegación con enlaces a las secciones -->
+            <ul class="flex gap-6 items-center m-0 p-0 list-none">
+                <li><a href="#inicio" class="text-white text-2xl transition-all duration-200 hover:text-amber-400 hover:scale-105">Inicio</a></li>
+                <li><a href="#destinos" class="text-white text-2xl transition-all duration-200 hover:text-amber-400 hover:scale-105">Destinos</a></li>
+                <li><a href="#galeria" class="text-white text-2xl transition-all duration-200 hover:text-amber-400 hover:scale-105">Galería</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Sección de inicio: video de fondo a pantalla completa -->
+    <section id="inicio" class="relative h-screen overflow-hidden">
+        <video class="absolute inset-0 w-full h-full object-cover" autoplay loop muted playsinline>
+            <source src="videos/playa.mp4" type="video/mp4">
+        </video>
+        <!-- Capa oscura semitransparente sobre el video -->
+        <div class="relative z-10 h-full flex items-center justify-center bg-black/20">
+            <h1 class="text-white text-4xl md:text-5xl lg:text-6xl font-bold text-center px-4">Travel anywhere</h1>
+        </div>
+    </section>
+
+    <!-- Sección de destinos: texto y video lado a lado -->
+    <section id="destinos" class="min-h-screen bg-amber-50 flex items-center">
+        <div class="max-w-7xl mx-auto px-6 w-full grid md:grid-cols-2 gap-12 items-center">
+            <div class="text-gray-800">
+                <h2 class="text-5xl font-bold mb-6">Destinations</h2>
+                <p class="text-xl leading-relaxed">Explore the most incredible places on the planet. From paradise beaches to towering mountains, every corner awaits your discovery.</p>
+            </div>
+            <!-- Video decorativo de paisaje invernal -->
+            <div class="rounded-2xl overflow-hidden shadow-2xl self-center max-h-[800px]">
+                <video class="w-full h-full object-cover rounded-2xl" autoplay loop muted playsinline>
+                    <source src="videos/nieve.mp4" type="video/mp4">
+                </video>
+            </div>
+        </div>
+    </section>
+
+    <!-- Galería de imágenes con efecto hover (zoom + capa oscura) -->
+    <section id="galeria" class="min-h-screen bg-gray-900 py-20 px-6">
+        <div class="max-w-7xl mx-auto">
+            <h2 class="text-5xl font-bold text-white text-center mb-4">Gallery</h2>
+            <p class="text-xl text-gray-400 text-center mb-12">Moments captured around the world</p>
+            <div class="grid grid-cols-2 gap-4 max-w-4xl mx-auto">
+                <!-- Imagen grande que ocupa 2 columnas -->
+                <div class="group relative overflow-hidden rounded-2xl aspect-video col-span-2">
+                    <img src="images/spain.jpg" alt="" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110">
+                    <div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+                </div>
+                <!-- Imagen pequeña (1 columna) -->
+                <div class="group relative overflow-hidden rounded-2xl aspect-video">
+                    <img src="images/chinesse.jpg" alt="" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110">
+                    <div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+                </div>
+                <!-- Imagen pequeña (1 columna) -->
+                <div class="group relative overflow-hidden rounded-2xl aspect-video">
+                    <img src="images/filandia.jpg" alt="" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110">
+                    <div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+                </div>
+                <!-- Imagen grande que ocupa 2 columnas -->
+                <div class="group relative overflow-hidden rounded-2xl aspect-video col-span-2">
+                    <img src="images/newyork.jpg" alt="" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110">
+                    <div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pie de página con logo, enlaces y copyright -->
+    <footer class="bg-gray-950 text-gray-400 py-12 px-6">
+        <div class="max-w-7xl mx-auto flex flex-col md:flex-row items-center justify-between gap-6">
+            <a href="#inicio" class="text-white font-semibold text-3xl">Travel</a>
+            <ul class="flex gap-6">
+                <li><a href="#inicio" class="hover:text-white transition-colors duration-200">Inicio</a></li>
+                <li><a href="#destinos" class="hover:text-white transition-colors duration-200">Destinos</a></li>
+                <li><a href="#galeria" class="hover:text-white transition-colors duration-200">Galería</a></li>
+            </ul>
+            <p class="text-sm">&copy; 2026 Travel. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Botón flotante de WhatsApp -->
+    <a href="https://wa.me/51123456789" class="fixed bottom-6 right-6 w-14 h-14 bg-green-500 rounded-full flex items-center justify-center shadow-lg z-40 hover:scale-110 hover:bg-green-600 transition-all duration-200" aria-label="WhatsApp">
+        <img src="images/WhatsApp.svg" alt="WhatsApp" class="w-8 h-8" />
+    </a>
+</body>
+</html>

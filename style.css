@@ -1,0 +1,7 @@
+/* Reset de márgenes y padding, scroll suave en toda la página */
+html, body {
+    margin: 0;
+    padding: 0;
+    scroll-behavior: smooth;
+}
+
